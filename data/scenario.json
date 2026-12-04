@@ -1,10 +1,18 @@
 {
-  "pharmacist": ["어서오세요", "열도 있으신가요?", "죄송합니다, 잠시만 기다려 주세요", "안녕히 가세요"],
-  "sign_words": [
-    {"words": ["배", "아프다"], "confidence": 0.7},
-    {"words": ["머리", "아프다", "어제"], "confidence": 0.92},
-    {"words": ["기침", "열"], "confidence": 0.88},
-    {"words": ["약", "주세요"], "confidence": 0.9}
+  "pharmacist": [
+    "어서오세요",
+    "언제부터 아프셨나요?",
+    "추가로 다른 증상이 있으신가요?",
+    "잠시만 기다려 주세요",
+    "5,000원입니다",
+    "안녕히 가세요"
   ],
-  "yes_no": [false, true, true, true]
+  "sign_words": [
+    {"words": ["배", "아프다"], "confidence": 0.9},
+    {"words": ["어제"], "confidence": 0.9},
+    {"words": ["네", "열"], "confidence": 0.88},
+    {"words": ["기다리다"], "confidence": 0.9},
+    {"words": ["감사합니다"], "confidence": 0.9}
+  ],
+  "yes_no": [true, true, true, true, true]
 }
