@@ -11,3 +11,4 @@ models/
 *.pt
 *.task
 app/sign/kslr/data/
+app/sign/kslr/data_prep/sen_index.json
