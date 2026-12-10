@@ -50,12 +50,12 @@ recognize("SYMPTOM")  # {"state": "SYMPTOM", "gloss": ["머리", "아프다"], "
 `$env:SIGN_MOCK="1"` 이면 웹캠 없이 `mock/{state}.json` 반환. `$env:SIGN_DEBUG="1"` 이면 디버그 화면.
 팀 저장소(`app/interfaces.py`)의 `SignRecognizer.recognize_words()/recognize_yes_no()` 와는 형식이 다름 -> 연결 담당과 맞출 것.
 
-## 현재 상태 (2026-12-10 10:50)
-- 데이터: AI Hub zip 11개 처리 (문장: 촬영자 02~05, 07 / 단어: 촬영자 01). 클립 80개.
-  네 30, 아프다 13, 배 12, 아니요 10, 감사합니다 6, 오늘 6, 머리 1, 목 1, 콧물 1
-- 모델 `train/model.pt`: 9개 단어, val(촬영자 05, 13개) 정확도 0.92. 보고서 `train/report.txt`
-- **주의**
-  - val이 한 사람 13개라 수치를 믿기 어려움
-  - 머리·목·콧물은 1개씩이라 검증 안 됨 (실제로 잘 안 될 가능성 큼)
-  - 허리·어제·일주일·열·기침은 데이터 없음 -> 인식 불가. 해당 state에서는 허용 어휘에서 빠짐
-- 데이터 더 받기: `$env:AIHUB_APIKEY` 설정 후 `stream_extract.py --auto` (이어서 받음), 그다음 `train/train.py`
+## 현재 상태 (2026-12-10 11:56, 자동 갱신)
+- 단어별 클립 수 (촬영자 수):
+  머리 2 (2명), 배 12 (6명), 목 2 (2명), 아프다 14 (6명), 오늘 6 (6명), 콧물 2 (2명), 네 35 (7명), 아니요 12 (6명), 감사합니다 6 (6명)
+- 데이터 없음 (인식 불가): 허리, 어제, 일주일, 열, 기침
+- 모델 `train/model.pt` val 정확도 0.923 (보고서 `train/report.txt`, 모델 파일은 git에 없음 -> `train/train.py` 로 학습)
+- 데이터 출처: AI Hub 영상에서 MediaPipe로 뽑은 것(`*_REALnn_*.npy`) + AI Hub 키포인트 zip(OpenPose)을 같은 형식으로 바꾼 것(`kp_*.npy`, `data_prep/kp_extract.py`)
+  - 키포인트 zip이 영상 zip보다 5배 작아서 단어 데이터는 이쪽으로 받음. 같은 단어로 비교해 좌표/좌우 일치 확인함
+- 처리한 키포인트 zip: 39602
+- val은 한 사람(촬영자 단위 분리)이라 수치는 참고용. 웹캠 실시간은 아직 실제로 해보지 않음

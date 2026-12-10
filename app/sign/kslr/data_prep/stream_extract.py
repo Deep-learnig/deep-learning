@@ -417,6 +417,8 @@ def cheap_first(keys, rngs, targets):
     # 문장 zip 4개(촬영자 2명)마다 단어 zip 1개를 끼워서, 시간이 모자라도 머리/목/콧물이 몇 명분은 들어가게
     sen = [k for k in order if rngs[k][0] == "SEN"]
     word = [k for k in order if rngs[k][0] == "WORD"]
+    if os.environ.get("SIGN_WORDS_FIRST") == "1":  # 문장 단어가 이미 충분할 때: 머리/목/콧물부터
+        return word + sen
     out = []
     while sen or word:
         out += sen[:4] + word[:1]

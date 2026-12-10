@@ -40,7 +40,8 @@ def load(data_dir: Path):
     labels = [w for w in VOCAB if any((data_dir / w).glob("*.npy"))]
     for li, w in enumerate(labels):
         for p in sorted((data_dir / w).glob("*.npy")):
-            xs.append(np.load(p).astype(np.float32))
+            a = np.load(p).astype(np.float32)
+            xs.append(a.reshape(len(a), -1))  # (30, 49, 2) 로 저장된 것도 (30, 98) 로
             ys.append(li)
             signers.append(signer_of(p))
     return np.stack(xs), np.array(ys), np.array(signers), labels
