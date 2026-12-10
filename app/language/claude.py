@@ -38,6 +38,34 @@ SYSTEM_PROMPT = """
 ["감사합니다"] -> 감사합니다.
 """
 
+# 약사 발화 의도 분류 프롬프트
+INTENT_PROMPT = """
+너는 약국에서 약사의 발화 의도를 분류하는 시스템이다.
+
+다음 세 가지 중 하나로 분류한다.
+
+1. question: 손님에게 정보를 묻거나 확인하는 발화
+2. info: 가격, 복약 방법, 안내, 인사, 요청 등의 발화
+3. apology: 사과하거나 미안함을 표현하는 발화
+
+사과 표현이 포함되어 있으면 apology를 우선한다.
+물음표가 없어도 질문의 의미라면 question으로 분류한다.
+
+예시:
+언제부터 아프셨나요? -> question
+다른 증상도 있으신가요 -> question
+어디가 아프세요 -> question
+잠시만 기다려 주세요 -> info
+오천 원입니다 -> info
+하루에 세 번 드세요 -> info
+어서 오세요 -> info
+안녕히 가세요 -> info
+죄송합니다 -> apology
+기다리게 해서 죄송해요 -> apology
+
+설명이나 추가 문장 없이
+question, info, apology 중 하나만 출력한다.
+"""
 
 class ClaudeLanguage:
 
@@ -185,15 +213,111 @@ class ClaudeLanguage:
         # 등록되지 않은 단어 조합은 그대로 반환
         return " ".join(words)
 
-    # 의도 분류: 다음 단계에서 구현 예정
+    
+    # 약사 발화 의도 분류
     def classify_intent(self, text: str) -> Intent:
+
+        if not text.strip():
+            return Intent.INFO
+
+        # LLM을 이용한 의도 분류
+        result = self._ask_claude(
+            INTENT_PROMPT,
+            text
+        )
+
+        result = result.strip().lower()
+        result = result.strip("\"'.`")
+
+        # Intent로 변환
+        intent_map = {
+            "question": Intent.QUESTION,
+            "info": Intent.INFO,
+            "apology": Intent.APOLOGY
+        }
+
+        if result in intent_map:
+            print("[Language] Claude 의도 분류 성공")
+            return intent_map[result]
+
+        # API 실패 또는 잘못된 응답 시 대체
+        print("[Language] 조건문 기반 의도 분류")
+
+        return self._fallback_intent(text)
+
+    # 조건문 기반 대체 의도 분류
+    def _fallback_intent(self, text: str) -> Intent:
+
+        text = text.strip()
+
+        # 사과 표현
+        apology_words = (
+            "죄송",
+            "미안",
+            "사과드립니다",
+            "사과합니다"
+        )
+
+        if any(word in text for word in apology_words):
+            return Intent.APOLOGY
+
+        # 물음표 확인
+        if "?" in text:
+            return Intent.QUESTION
+
+        # 문장 끝의 문장부호 제거
+        text = text.rstrip(".!?。 ")
+
+        # 질문형 어미 확인
+        question_endings = (
+            "나요",
+            "까요",
+            "니까",
+            "신가요",
+            "인가요",
+            "세요",
+            "어요",
+            "아요"
+        )
+
+        question_words = (
+            "언제",
+            "어디",
+            "어떻게",
+            "어떤",
+            "무엇",
+            "뭐",
+            "얼마나",
+            "며칠",
+            "몇",
+            "아프",
+            "있으",
+            "계시",
+            "없으"
+        )
+
+        # 질문형 어미
+        if text.endswith(("나요", "까요", "니까", "신가요", "인가요")):
+            return Intent.QUESTION
+
+        # 물음표가 없는 질문
+        if (
+            text.endswith(question_endings)
+            and any(word in text for word in question_words)
+        ):
+            return Intent.QUESTION
+
+        # 나머지는 안내로 분류
         return Intent.INFO
 
 
-# 문장 변환 개별 실행 테스트
+
+# 문장 변환 및 의도 분류 개별 실행 테스트
 if __name__ == "__main__":
 
     language = ClaudeLanguage()
+
+    print("\n===== 문장 변환 테스트 =====")
 
     test_words = [
         ["배", "아프다"],
@@ -215,4 +339,28 @@ if __name__ == "__main__":
 
         print(f"입력: {words}")
         print(f"출력: {sentence}")
+        print("-" * 40)
+
+    print("\n===== 의도 분류 테스트 =====")
+
+    test_texts = [
+        "언제부터 아프셨나요?",
+        "언제부터 아프셨나요",
+        "다른 증상도 있으신가요?",
+        "어디가 아프세요",
+        "잠시만 기다려 주세요.",
+        "오천 원입니다.",
+        "하루에 세 번 드세요.",
+        "죄송합니다.",
+        "기다리게 해서 죄송해요.",
+        "어서 오세요.",
+        "안녕히 가세요."
+    ]
+
+    for text in test_texts:
+
+        intent = language.classify_intent(text)
+
+        print(f"입력: {text}")
+        print(f"의도: {intent.value}")
         print("-" * 40)
