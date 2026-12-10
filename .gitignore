@@ -5,3 +5,10 @@ __pycache__/
 *.mp4
 *.avi
 models/
+
+# 수어 모듈 데이터/모델
+*.npy
+*.pt
+*.task
+app/sign/kslr/data/
+app/sign/kslr/data_prep/sen_index.json
