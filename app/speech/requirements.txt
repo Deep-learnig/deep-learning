@@ -1,0 +1,5 @@
+gTTS
+pygame
+numpy
+sounddevice
+faster-whisper
