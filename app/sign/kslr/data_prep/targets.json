@@ -2817,6 +2817,168 @@
 "end": 2.67
 },
 {
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL01_F.mp4",
+"signer": "01",
+"split": "train",
+"start": 1.369,
+"end": 3.366
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL02_F.mp4",
+"signer": "02",
+"split": "train",
+"start": 1.301,
+"end": 3.799
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL03_F.mp4",
+"signer": "03",
+"split": "train",
+"start": 1.349,
+"end": 3.57
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL04_F.mp4",
+"signer": "04",
+"split": "train",
+"start": 2.064,
+"end": 4.641
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL05_F.mp4",
+"signer": "05",
+"split": "train",
+"start": 2.417,
+"end": 4.8
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL06_F.mp4",
+"signer": "06",
+"split": "train",
+"start": 1.32,
+"end": 4.039
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL07_F.mp4",
+"signer": "07",
+"split": "train",
+"start": 1.424,
+"end": 3.987
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL08_F.mp4",
+"signer": "08",
+"split": "train",
+"start": 2.036,
+"end": 4.384
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL09_F.mp4",
+"signer": "09",
+"split": "train",
+"start": 1.516,
+"end": 2.99
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL10_F.mp4",
+"signer": "10",
+"split": "train",
+"start": 1.493,
+"end": 3.611
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL11_F.mp4",
+"signer": "11",
+"split": "train",
+"start": 1.475,
+"end": 4.254
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL12_F.mp4",
+"signer": "12",
+"split": "train",
+"start": 1.615,
+"end": 3.719
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL13_F.mp4",
+"signer": "13",
+"split": "train",
+"start": 0.71,
+"end": 3.55
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL14_F.mp4",
+"signer": "14",
+"split": "train",
+"start": 1.155,
+"end": 4.524
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL15_F.mp4",
+"signer": "15",
+"split": "train",
+"start": 1.563,
+"end": 3.968
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL16_F.mp4",
+"signer": "16",
+"split": "train",
+"start": 1.352,
+"end": 3.836
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL17_F.mp4",
+"signer": "17",
+"split": "val",
+"start": 0.914,
+"end": 2.739
+},
+{
+"word": "열",
+"aihub_label": "체온",
+"video": "NIA_SL_WORD0288_REAL18_F.mp4",
+"signer": "18",
+"split": "val",
+"start": 1.394,
+"end": 3.14
+},
+{
 "word": "콧물",
 "aihub_label": "콧물",
 "video": "NIA_SL_WORD1239_REAL01_F.mp4",
@@ -3301,5 +3463,50 @@
 "split": "val",
 "start": 1.451,
 "end": 2.089
+},
+{
+"word": "어제",
+"aihub_label": "어제밤",
+"video": "NIA_SL_WORD0309_REAL02_F.mp4",
+"signer": "02",
+"split": "train",
+"start": 1.523,
+"end": 3.09
+},
+{
+"word": "어제",
+"aihub_label": "어제밤",
+"video": "NIA_SL_WORD0309_REAL08_F.mp4",
+"signer": "08",
+"split": "train",
+"start": 1.779,
+"end": 3.447
+},
+{
+"word": "어제",
+"aihub_label": "어제밤",
+"video": "NIA_SL_WORD0309_REAL09_F.mp4",
+"signer": "09",
+"split": "train",
+"start": 1.731,
+"end": 3.012
+},
+{
+"word": "어제",
+"aihub_label": "어제밤",
+"video": "NIA_SL_WORD0309_REAL16_F.mp4",
+"signer": "16",
+"split": "train",
+"start": 1.905,
+"end": 4.016
+},
+{
+"word": "어제",
+"aihub_label": "어제밤",
+"video": "NIA_SL_WORD0309_REAL17_F.mp4",
+"signer": "17",
+"split": "val",
+"start": 1.018,
+"end": 2.048
 }
 ]

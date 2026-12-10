@@ -56,7 +56,10 @@ def clip(frames: np.ndarray, start: float, end: float):
 
 def run(kind: str, signer: int, targets: list):
     key = str(KEYS[kind](signer))
-    done_f = OUT / "kp_done" / f"{key}.json"
+    only = os.environ.get("SIGN_KP_WORDS")  # 예: "어제,열" -> 이 단어만, 끝난 zip도 다시 (완료 표시는 따로)
+    if only:
+        targets = [t for t in targets if t["word"] in only.split(",")]
+    done_f = OUT / "kp_done" / (f"{key}_{only.replace(',', '_')}.json" if only else f"{key}.json")
     done_f.parent.mkdir(parents=True, exist_ok=True)
     if done_f.exists():
         print(key, "이미 처리함"); return
@@ -129,7 +132,8 @@ if __name__ == "__main__":
     for kind in [kind]:
         tag = "WORD" if kind == "word" else "SEN"
         for s in signers:
-            ts = [t for t in targets if f"{tag}" in t["video"] and f"_REAL{s:02d}_" in t["video"]]
+            ts = [t for t in targets if f"{tag}" in t["video"] and f"_REAL{s:02d}_" in t["video"]
+                  and t["word"] in (os.environ.get("SIGN_KP_WORDS") or t["word"]).split(",")]
             if ts:
                 for attempt in range(3):
                     try:

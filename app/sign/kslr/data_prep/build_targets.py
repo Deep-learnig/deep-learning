@@ -30,6 +30,8 @@ def main():
                 # ponytail: 문장 1100번 이후는 zip 끝쪽이라 그것 때문에 zip 전체를 받게 됨 -> 제외. 데이터가 모자라면 풀 것
                 if m.group(1).startswith("SEN") and int(m.group(1)[3:7]) > 1100:
                     continue
+                if m.group(1).startswith("WORD2573"):  # 체온 두 번째 버전. WORD0288(16명)로 충분, 이건 zip 끝쪽
+                    continue
                 for d in json.loads(z.read(info))["data"]:
                     for a in d["attributes"]:
                         word = LABEL_TO_WORD.get(a["name"].strip())
