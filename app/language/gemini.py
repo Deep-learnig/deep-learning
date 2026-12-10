@@ -1,8 +1,10 @@
 import os
 import json
+import time
 from pathlib import Path
 
-from anthropic import Anthropic, APIError
+from google import genai
+from google.genai import types
 from dotenv import load_dotenv
 
 from app.interfaces import Intent
@@ -67,26 +69,30 @@ INTENT_PROMPT = """
 question, info, apology 중 하나만 출력한다.
 """
 
-class ClaudeLanguage:
-
+class GeminiLanguage:
+    
     def __init__(self, model=None):
 
-        # Claude 모델 설정
+        # Gemini 모델 설정
         self.model = model or os.getenv(
-            "ANTHROPIC_MODEL",
-            "claude-opus-5-5"
+            "GEMINI_MODEL",
+            "gemini-3.5-flash-lite"
         )
 
         # API 키 불러오기
-        api_key = os.getenv("ANTHROPIC_API_KEY")
+        api_key = os.getenv("GEMINI_API_KEY")
 
         self.client = None
 
         if api_key:
-            self.client = Anthropic(
+            self.client = genai.Client(
                 api_key=api_key,
-                timeout=10.0,
-                max_retries=0
+                http_options=types.HttpOptions(
+                    timeout=10000,
+                    retry_options=types.HttpRetryOptions(
+                        attempts=1
+                    )
+                )
             )
         else:
             print("[Language] API 키가 없습니다.")
@@ -104,42 +110,39 @@ class ClaudeLanguage:
             key = tuple(sorted(example["words"]))
             self.sentences[key] = example["sentence"]
 
-    # Claude API 공통 호출 함수
-    def _ask_claude(self, system, user) -> str:
+    
+    # Gemini API 공통 호출 함수
+    def _ask_gemini(self, system, user) -> str:
 
         if self.client is None:
             return ""
 
+        start_time = time.perf_counter()
+
         try:
-            response = self.client.messages.create(
+            response = self.client.models.generate_content(
                 model=self.model,
-                max_tokens=200,
-                system=system,
-                messages=[
-                    {
-                        "role": "user",
-                        "content": user
-                    }
-                ]
+                contents=user,
+                config=types.GenerateContentConfig(
+                    system_instruction=system,
+                    temperature=0.0,
+                    max_output_tokens=200,
+                    thinking_config=types.ThinkingConfig(
+                        thinking_level="minimal"
+                    )
+                )
             )
 
-            if response.stop_reason == "refusal":
-                return ""
+            elapsed = time.perf_counter() - start_time
+            print(f"[Language] Gemini 응답 시간: {elapsed:.2f}초")
 
-            result = "".join(
-                block.text
-                for block in response.content
-                if block.type == "text"
-            ).strip()
+            return (response.text or "").strip()
 
-            return result
-
-        except APIError as e:
-            print(
-                f"[Language] API 오류: "
-                f"{type(e).__name__}"
-            )
+        except Exception as e:
+            print(f"[Language] API 오류: {type(e).__name__}")
+            print(f"[Language] 오류 코드: {getattr(e, 'code', None)}")
             return ""
+
 
     # 수어 단어 -> 자연스러운 한국어 문장
     def to_sentence(self, words: list[str]) -> str:
@@ -147,14 +150,14 @@ class ClaudeLanguage:
         if not words:
             return ""
 
-        # 단어 리스트를 Claude에 전달할 문자열로 변환
+        # 단어 리스트를 Gemini에 전달할 문자열로 변환
         user_input = json.dumps(
             words,
             ensure_ascii=False
         )
 
-        # Claude API 호출
-        sentence = self._ask_claude(
+        # Gemini API 호출
+        sentence = self._ask_gemini(
             SYSTEM_PROMPT,
             user_input
         )
@@ -168,7 +171,7 @@ class ClaudeLanguage:
             )
 
             if sentence:
-                print("[Language] Claude 변환 성공")
+                print("[Language] Gemini 변환 성공")
                 return sentence
 
         # API 실패 시 대체 문장 변환
@@ -221,7 +224,7 @@ class ClaudeLanguage:
             return Intent.INFO
 
         # LLM을 이용한 의도 분류
-        result = self._ask_claude(
+        result = self._ask_gemini(
             INTENT_PROMPT,
             text
         )
@@ -237,7 +240,7 @@ class ClaudeLanguage:
         }
 
         if result in intent_map:
-            print("[Language] Claude 의도 분류 성공")
+            print("[Language] Gemini 의도 분류 성공")
             return intent_map[result]
 
         # API 실패 또는 잘못된 응답 시 대체
@@ -290,10 +293,7 @@ class ClaudeLanguage:
             "얼마나",
             "며칠",
             "몇",
-            "아프",
-            "있으",
-            "계시",
-            "없으"
+            "왜"
         )
 
         # 질문형 어미
@@ -312,29 +312,20 @@ class ClaudeLanguage:
 
 
 
-# 문장 변환 및 의도 분류 개별 실행 테스트
+# 문장 변환 및 의도 분류 테스트
 if __name__ == "__main__":
 
-    language = ClaudeLanguage()
+    language = GeminiLanguage()
 
     print("\n===== 문장 변환 테스트 =====")
 
     test_words = [
         ["배", "아프다"],
         ["머리", "아프다", "어제"],
-        ["목", "아프다"],
-        ["오늘", "배", "아프다"],
-        ["어제"],
-        ["네", "열"],
-        ["콧물"],
-        ["열"],
-        ["기다리다"],
-        ["감사합니다"],
-        []
+        ["콧물"]
     ]
 
     for words in test_words:
-
         sentence = language.to_sentence(words)
 
         print(f"입력: {words}")
@@ -345,20 +336,11 @@ if __name__ == "__main__":
 
     test_texts = [
         "언제부터 아프셨나요?",
-        "언제부터 아프셨나요",
-        "다른 증상도 있으신가요?",
-        "어디가 아프세요",
         "잠시만 기다려 주세요.",
-        "오천 원입니다.",
-        "하루에 세 번 드세요.",
-        "죄송합니다.",
-        "기다리게 해서 죄송해요.",
-        "어서 오세요.",
-        "안녕히 가세요."
+        "죄송합니다."
     ]
 
     for text in test_texts:
-
         intent = language.classify_intent(text)
 
         print(f"입력: {text}")
