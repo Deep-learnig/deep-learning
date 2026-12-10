@@ -1,0 +1,884 @@
+{
+ "머리": [
+  {
+   "word_id": "WORD1249",
+   "signer": "01",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "02",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "03",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "04",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "05",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "06",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "07",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "08",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "09",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "10",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "11",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "12",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "13",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "14",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "15",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "16",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "17",
+   "split": "val",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1249",
+   "signer": "18",
+   "split": "val",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  }
+ ],
+ "배": [],
+ "목": [
+  {
+   "word_id": "WORD1376",
+   "signer": "01",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "02",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "03",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "04",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "05",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "06",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "07",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "08",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "09",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "10",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "11",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "12",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "13",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "14",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "15",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "16",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "17",
+   "split": "val",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1376",
+   "signer": "18",
+   "split": "val",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  }
+ ],
+ "허리": [],
+ "아프다": [
+  {
+   "word_id": "WORD1152",
+   "signer": "01",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "02",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "03",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "04",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "05",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "06",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "07",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "08",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "09",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "10",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "11",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "12",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "13",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "14",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "15",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "16",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "17",
+   "split": "val",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1152",
+   "signer": "18",
+   "split": "val",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  }
+ ],
+ "오늘": [],
+ "어제": [],
+ "일주일": [],
+ "열": [],
+ "기침": [],
+ "콧물": [
+  {
+   "word_id": "WORD1239",
+   "signer": "01",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "02",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "03",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "04",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "05",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "06",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "07",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "08",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "09",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "10",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "11",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "12",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "13",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "14",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "15",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "16",
+   "split": "train",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "17",
+   "split": "val",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  },
+  {
+   "word_id": "WORD1239",
+   "signer": "18",
+   "split": "val",
+   "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+   ]
+  }
+ ],
+ "네": [],
+ "아니요": [],
+ "감사합니다": []
+}
