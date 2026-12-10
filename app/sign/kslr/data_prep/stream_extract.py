@@ -27,9 +27,10 @@ import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "sign"))
-OUT = ROOT / "data" / "npy"
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from config import DATA_DIR, KSLR, load_env  # noqa: E402
+
+OUT = DATA_DIR / "npy"
 URL = "https://api.aihub.or.kr/down/0.6/103.do?fileSn={}"
 PART_RE = re.compile(r"(.+)\.part(\d+)$")
 ID_RE = re.compile(r"(WORD|SEN)(\d+)_REAL(\d+)")
@@ -527,7 +528,8 @@ if __name__ == "__main__":
         selftest()
         sys.exit()
     OUT.mkdir(parents=True, exist_ok=True)
-    targets = json.loads((ROOT / "sign/data_prep/targets.json").read_text(encoding="utf-8"))
+    load_env()
+    targets = json.loads((KSLR / "data_prep/targets.json").read_text(encoding="utf-8"))
     by_video = {}
     for t in targets:
         by_video.setdefault(t["video"], []).append(t)

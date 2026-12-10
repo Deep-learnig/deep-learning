@@ -1,7 +1,33 @@
 """수어 모듈 설정값. 학습(Colab)과 실시간이 같은 값을 써야 한다."""
+import os
+from pathlib import Path
+
+# 경로: 이 모듈 폴더 기준이라 reachy-mini/sign 이든 app/sign/kslr 이든 그대로 동작
+KSLR = Path(__file__).resolve().parent
+_legacy = KSLR.parent / "data" / "npy"  # 처음 만든 곳(reachy-mini/data) 호환
+DATA_DIR = Path(os.environ.get("SIGN_DATA_DIR") or (KSLR.parent / "data" if _legacy.is_dir() else KSLR / "data"))
+
+
+def find_env():
+    """가장 가까운 상위 폴더의 .env (API 키). 없으면 None"""
+    for d in [KSLR, *KSLR.parents][:5]:
+        if (d / ".env").exists():
+            return d / ".env"
+    return None
+
+
+def load_env():
+    f = find_env()
+    if f:
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if "=" in line and not line.lstrip().startswith("#"):
+                k, v = line.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
 
 VOCAB = ["머리", "배", "목", "허리", "아프다", "오늘", "어제", "일주일",
-         "열", "기침", "콧물", "네", "아니요", "감사합니다"]
+         "열", "기침", "콧물", "네", "아니요", "감사합니다",
+         "기다리다"]  # 팀 시나리오(app 쪽 data/scenario.json) 단어. state 없이 부를 때(ALL)만 인식
 
 STATE_VOCAB = {
     "SYMPTOM": ["머리", "배", "목", "허리", "아프다"],
@@ -17,7 +43,7 @@ STATE_VOCAB = {
 AIHUB_ALIAS = {
     "머리": ["머리"], "배": ["배"], "목": ["목"], "아프다": ["아프다"],
     "오늘": ["오늘"], "콧물": ["콧물"], "감사합니다": ["감사합니다"],
-    "네": ["맞다"], "아니요": ["아니다"],
+    "네": ["맞다"], "아니요": ["아니다"], "기다리다": ["기다리다"],
 }
 MAX_CLIPS_PER_WORD = 80  # 맞다처럼 구간이 수천 개인 단어 제한
 

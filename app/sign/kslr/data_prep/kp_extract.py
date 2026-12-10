@@ -15,27 +15,17 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-sys.path.insert(0, str(HERE)); sys.path.insert(0, str(ROOT / "sign"))
-from config import CLIP_MARGIN_SEC, MIN_HAND_RATIO, N_POINTS  # noqa: E402
+sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent))
+from config import CLIP_MARGIN_SEC, DATA_DIR, MIN_HAND_RATIO, N_POINTS, load_env  # noqa: E402
 from features import hand_ratio, normalize, resample  # noqa: E402
 from kp_zip import iter_zip  # noqa: E402
 from stream_extract import ResumableStream, open_stream, zip_chunks_from_tar  # noqa: E402
 
-OUT = ROOT / "data" / "npy"
+OUT = DATA_DIR / "npy"
 FPS = 30
 OP_POSE = [0, 5, 2, 6, 3, 7, 4]  # MediaPipe [코, 왼어깨, 오른어깨, 왼팔꿈치, 오른팔꿈치, 왼손목, 오른손목]
 STEM_RE = re.compile(r"(NIA_SL_(WORD|SEN)\d+_REAL(\d+)_[A-Z])")
 KEYS = {"word": lambda s: 39600 if s == 1 else 39600 + s, "sen": lambda s: 39583 if s == 1 else 39583 + s}
-
-
-def load_env():
-    f = ROOT / ".env"
-    if f.exists():
-        for line in f.read_text(encoding="utf-8").splitlines():
-            if "=" in line and not line.lstrip().startswith("#"):
-                k, v = line.split("=", 1)
-                os.environ.setdefault(k.strip(), v.strip().strip('"'))
 
 
 def frame_points(js: dict) -> np.ndarray:

@@ -31,13 +31,9 @@ SYSTEM = (
 )
 
 
-def load_env():
-    p = SIGN.parent / ".env"
-    if p.exists():
-        for line in p.read_text(encoding="utf-8").splitlines():
-            if "=" in line and not line.lstrip().startswith("#"):
-                k, v = line.split("=", 1)
-                os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+def load_env():  # 가장 가까운 상위 폴더의 .env
+    from config import load_env as _load
+    _load()
 
 
 def fallback(gloss: list[str]) -> str:

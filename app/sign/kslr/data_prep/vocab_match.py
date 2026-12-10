@@ -7,16 +7,17 @@ import json
 import re
 import zipfile
 from collections import defaultdict
+import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-AIHUB = ROOT / "data" / "aihub" / "004.수어영상"
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from config import DATA_DIR, KSLR, VOCAB  # noqa: E402
+
+AIHUB = DATA_DIR / "aihub" / "004.수어영상"
 ZIPS = {
     "train": AIHUB / "1.Training/라벨링데이터/REAL/WORD/01_real_word_morpheme.zip",
     "val": AIHUB / "2.Validation/라벨링데이터/REAL/WORD/01_real_word_morpheme.zip",
 }
-VOCAB = ["머리", "배", "목", "허리", "아프다", "오늘", "어제", "일주일",
-         "열", "기침", "콧물", "네", "아니요", "감사합니다"]
 NAME_RE = re.compile(r"NIA_SL_(WORD\d+)_REAL(\d+)_([A-Z])_morpheme\.json$")
 
 

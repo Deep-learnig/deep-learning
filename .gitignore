@@ -10,3 +10,4 @@ models/
 *.npy
 *.pt
 *.task
+app/sign/kslr/data/

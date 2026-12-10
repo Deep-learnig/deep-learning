@@ -8,13 +8,14 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "sign"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from config import VOCAB  # noqa: E402
 from features import video_to_seq  # noqa: E402
 
-SRC = ROOT / "data" / "custom"
-OUT = ROOT / "data" / "npy"
+from config import DATA_DIR  # noqa: E402
+
+SRC = DATA_DIR / "custom"
+OUT = DATA_DIR / "npy"
 
 
 def main():

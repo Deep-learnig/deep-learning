@@ -11,10 +11,9 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import AIHUB_ALIAS, MAX_CLIPS_PER_WORD  # noqa: E402
+from config import AIHUB_ALIAS, DATA_DIR, MAX_CLIPS_PER_WORD  # noqa: E402
 
-ROOT = Path(__file__).resolve().parents[2]
-AIHUB = ROOT / "data" / "aihub" / "004.수어영상"
+AIHUB = DATA_DIR / "aihub" / "004.수어영상"
 NAME_RE = re.compile(r"NIA_SL_((?:WORD|SEN)\d+_REAL(\d+))_F_morpheme\.json$")
 LABEL_TO_WORD = {lab: w for w, labs in AIHUB_ALIAS.items() for lab in labs}
 
@@ -27,6 +26,9 @@ def main():
             for info in z.infolist():
                 m = NAME_RE.search(info.filename)
                 if not m:
+                    continue
+                # ponytail: 문장 1100번 이후는 zip 끝쪽이라 그것 때문에 zip 전체를 받게 됨 -> 제외. 데이터가 모자라면 풀 것
+                if m.group(1).startswith("SEN") and int(m.group(1)[3:7]) > 1100:
                     continue
                 for d in json.loads(z.read(info))["data"]:
                     for a in d["attributes"]:

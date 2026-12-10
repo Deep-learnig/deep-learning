@@ -7,10 +7,13 @@ import json
 import re
 import zipfile
 from collections import Counter, defaultdict
+import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-AIHUB = ROOT / "data" / "aihub" / "004.수어영상"
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from config import DATA_DIR, KSLR  # noqa: E402
+
+AIHUB = DATA_DIR / "aihub" / "004.수어영상"
 # 단어 정확 일치 + 대체 후보
 TARGETS = ["머리", "배", "목", "허리", "아프다", "오늘", "어제", "일주일", "열", "기침",
            "콧물", "네", "아니요", "감사합니다", "감사", "맞다", "아니다", "없다", "예",

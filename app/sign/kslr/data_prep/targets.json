@@ -720,6 +720,654 @@
 "end": 4.724
 },
 {
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL01_F.mp4",
+"signer": "01",
+"split": "train",
+"start": 2.155,
+"end": 2.655
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL02_F.mp4",
+"signer": "02",
+"split": "train",
+"start": 2.081,
+"end": 2.976
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL03_F.mp4",
+"signer": "03",
+"split": "train",
+"start": 2.049,
+"end": 3.318
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL04_F.mp4",
+"signer": "04",
+"split": "train",
+"start": 2.188,
+"end": 3.273
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL05_F.mp4",
+"signer": "05",
+"split": "train",
+"start": 1.725,
+"end": 2.597
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL06_F.mp4",
+"signer": "06",
+"split": "train",
+"start": 2.155,
+"end": 2.898
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL07_F.mp4",
+"signer": "07",
+"split": "train",
+"start": 1.786,
+"end": 2.82
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL08_F.mp4",
+"signer": "08",
+"split": "train",
+"start": 1.983,
+"end": 2.874
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL09_F.mp4",
+"signer": "09",
+"split": "train",
+"start": 2.614,
+"end": 3.732
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL10_F.mp4",
+"signer": "10",
+"split": "train",
+"start": 2.59,
+"end": 3.555
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL11_F.mp4",
+"signer": "11",
+"split": "train",
+"start": 2.85,
+"end": 3.981
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL12_F.mp4",
+"signer": "12",
+"split": "train",
+"start": 1.855,
+"end": 2.926
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL13_F.mp4",
+"signer": "13",
+"split": "train",
+"start": 2.749,
+"end": 3.5
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL14_F.mp4",
+"signer": "14",
+"split": "train",
+"start": 3.025,
+"end": 3.974
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL15_F.mp4",
+"signer": "15",
+"split": "train",
+"start": 2.237,
+"end": 3.267
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL16_F.mp4",
+"signer": "16",
+"split": "train",
+"start": 2.245,
+"end": 3.578
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL17_F.mp4",
+"signer": "17",
+"split": "val",
+"start": 2.045,
+"end": 3.037
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0173_REAL18_F.mp4",
+"signer": "18",
+"split": "val",
+"start": 2.426,
+"end": 3.638
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL01_F.mp4",
+"signer": "01",
+"split": "train",
+"start": 2.853,
+"end": 3.353
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL02_F.mp4",
+"signer": "02",
+"split": "train",
+"start": 2.077,
+"end": 2.999
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL03_F.mp4",
+"signer": "03",
+"split": "train",
+"start": 2.439,
+"end": 3.564
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL04_F.mp4",
+"signer": "04",
+"split": "train",
+"start": 2.892,
+"end": 3.963
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL05_F.mp4",
+"signer": "05",
+"split": "train",
+"start": 1.667,
+"end": 2.611
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL06_F.mp4",
+"signer": "06",
+"split": "train",
+"start": 2.025,
+"end": 3.177
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL07_F.mp4",
+"signer": "07",
+"split": "train",
+"start": 1.812,
+"end": 2.768
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL08_F.mp4",
+"signer": "08",
+"split": "train",
+"start": 2.465,
+"end": 3.408
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL09_F.mp4",
+"signer": "09",
+"split": "train",
+"start": 2.555,
+"end": 3.623
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL10_F.mp4",
+"signer": "10",
+"split": "train",
+"start": 2.752,
+"end": 3.789
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL11_F.mp4",
+"signer": "11",
+"split": "train",
+"start": 2.996,
+"end": 4.253
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL12_F.mp4",
+"signer": "12",
+"split": "train",
+"start": 2.574,
+"end": 3.618
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL13_F.mp4",
+"signer": "13",
+"split": "train",
+"start": 2.698,
+"end": 3.492
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL14_F.mp4",
+"signer": "14",
+"split": "train",
+"start": 3.5,
+"end": 4.313
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL15_F.mp4",
+"signer": "15",
+"split": "train",
+"start": 2.709,
+"end": 4.025
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL16_F.mp4",
+"signer": "16",
+"split": "train",
+"start": 2.287,
+"end": 3.456
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL17_F.mp4",
+"signer": "17",
+"split": "val",
+"start": 2.593,
+"end": 3.971
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0174_REAL18_F.mp4",
+"signer": "18",
+"split": "val",
+"start": 2.206,
+"end": 3.507
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL01_F.mp4",
+"signer": "01",
+"split": "train",
+"start": 2.575,
+"end": 3.483
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL02_F.mp4",
+"signer": "02",
+"split": "train",
+"start": 2.256,
+"end": 3.042
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL03_F.mp4",
+"signer": "03",
+"split": "train",
+"start": 2.303,
+"end": 3.082
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL04_F.mp4",
+"signer": "04",
+"split": "train",
+"start": 2.588,
+"end": 3.468
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL05_F.mp4",
+"signer": "05",
+"split": "train",
+"start": 1.848,
+"end": 2.892
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL06_F.mp4",
+"signer": "06",
+"split": "train",
+"start": 1.895,
+"end": 3.015
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL07_F.mp4",
+"signer": "07",
+"split": "train",
+"start": 2.214,
+"end": 2.814
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL08_F.mp4",
+"signer": "08",
+"split": "train",
+"start": 2.121,
+"end": 2.929
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL09_F.mp4",
+"signer": "09",
+"split": "train",
+"start": 2.372,
+"end": 3.567
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL10_F.mp4",
+"signer": "10",
+"split": "train",
+"start": 2.843,
+"end": 4.067
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL11_F.mp4",
+"signer": "11",
+"split": "train",
+"start": 2.752,
+"end": 3.824
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL12_F.mp4",
+"signer": "12",
+"split": "train",
+"start": 1.893,
+"end": 2.758
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL13_F.mp4",
+"signer": "13",
+"split": "train",
+"start": 2.435,
+"end": 3.764
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL14_F.mp4",
+"signer": "14",
+"split": "train",
+"start": 3.006,
+"end": 4.027
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL15_F.mp4",
+"signer": "15",
+"split": "train",
+"start": 2.759,
+"end": 4.135
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL16_F.mp4",
+"signer": "16",
+"split": "train",
+"start": 1.745,
+"end": 2.746
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL17_F.mp4",
+"signer": "17",
+"split": "val",
+"start": 3.552,
+"end": 4.582
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0298_REAL18_F.mp4",
+"signer": "18",
+"split": "val",
+"start": 2.598,
+"end": 3.815
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL01_F.mp4",
+"signer": "01",
+"split": "train",
+"start": 2.106,
+"end": 2.685
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL02_F.mp4",
+"signer": "02",
+"split": "train",
+"start": 2.683,
+"end": 3.183
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL03_F.mp4",
+"signer": "03",
+"split": "train",
+"start": 2.054,
+"end": 2.447
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL04_F.mp4",
+"signer": "04",
+"split": "train",
+"start": 2.072,
+"end": 2.572
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL05_F.mp4",
+"signer": "05",
+"split": "train",
+"start": 1.69,
+"end": 2.075
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL06_F.mp4",
+"signer": "06",
+"split": "train",
+"start": 2.085,
+"end": 2.585
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL07_F.mp4",
+"signer": "07",
+"split": "train",
+"start": 2.205,
+"end": 2.705
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL08_F.mp4",
+"signer": "08",
+"split": "train",
+"start": 2.13,
+"end": 2.487
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL09_F.mp4",
+"signer": "09",
+"split": "train",
+"start": 2.075,
+"end": 2.646
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL10_F.mp4",
+"signer": "10",
+"split": "train",
+"start": 2.155,
+"end": 2.77
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL11_F.mp4",
+"signer": "11",
+"split": "train",
+"start": 2.593,
+"end": 2.993
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL12_F.mp4",
+"signer": "12",
+"split": "train",
+"start": 1.734,
+"end": 2.363
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL13_F.mp4",
+"signer": "13",
+"split": "train",
+"start": 1.534,
+"end": 2.034
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL14_F.mp4",
+"signer": "14",
+"split": "train",
+"start": 2.439,
+"end": 2.81
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL15_F.mp4",
+"signer": "15",
+"split": "train",
+"start": 1.978,
+"end": 2.541
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL16_F.mp4",
+"signer": "16",
+"split": "train",
+"start": 2.608,
+"end": 3.208
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL17_F.mp4",
+"signer": "17",
+"split": "val",
+"start": 2.809,
+"end": 3.475
+},
+{
+"word": "기다리다",
+"aihub_label": "기다리다",
+"video": "NIA_SL_SEN0299_REAL18_F.mp4",
+"signer": "18",
+"split": "val",
+"start": 2.655,
+"end": 3.237
+},
+{
 "word": "오늘",
 "aihub_label": "오늘",
 "video": "NIA_SL_SEN0253_REAL01_F.mp4",

@@ -17,10 +17,10 @@ from torch import nn
 
 SIGN = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SIGN))
-from config import MIRROR_SAFE, N_POINTS, POSE_IDX, SEQ_LEN, VAL_RATIO, VOCAB  # noqa: E402
+from config import DATA_DIR, MIRROR_SAFE, N_POINTS, POSE_IDX, SEQ_LEN, VAL_RATIO, VOCAB  # noqa: E402
 from model import MODEL_PATH, SignGRU  # noqa: E402
 
-DATA = SIGN.parent / "data" / "npy"
+DATA = DATA_DIR / "npy"
 # 좌우 반전 시 맞바꿀 점: 왼손<->오른손, 포즈 좌우 쌍(11<->12, 13<->14, 15<->16)
 _POSE_SWAP = {POSE_IDX.index(a): POSE_IDX.index(b) for a, b in
               [(11, 12), (12, 11), (13, 14), (14, 13), (15, 16), (16, 15)]}
