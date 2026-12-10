@@ -1,5 +1,6 @@
 import argparse
 import json
+from contextlib import ExitStack
 from pathlib import Path
 
 from app.language.dummy import DummyLanguage
@@ -21,6 +22,19 @@ def build_sign(kind: str, scenario: dict):
         return DummySign(scenario)
 
 
+def build_robot(kind: str, stack: ExitStack):
+    """로봇 연결에 실패하면 DummyRobot으로 대체 (자막/대화는 계속 진행)."""
+    if kind == "reachy":
+        try:
+            from reachy_mini import ReachyMini
+            from app.robot.reachy import ReachyRobot
+            return ReachyRobot(stack.enter_context(ReachyMini()))
+        except Exception as e:  # noqa: BLE001  SDK 없음 / 데몬 미실행 / 연결 실패
+            print(f"[연동] 로봇 연결 실패 -> 더미 로봇으로 진행: {type(e).__name__}")
+    from app.robot.dummy import DummyRobot
+    return DummyRobot()
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--sign", choices=["dummy", "webcam"], default="dummy")
@@ -32,7 +46,8 @@ def main() -> None:
     path = Path(__file__).parent / "data" / "scenario.json"
     scenario = json.loads(path.read_text(encoding="utf-8"))
 
-    def run(robot):
+    with ExitStack() as stack:
+        robot = build_robot(args.robot, stack)
         screen = ConsoleScreen()
         if args.ui == "window":
             from app.ui.window import WindowScreen
@@ -43,15 +58,6 @@ def main() -> None:
             screen.run_with(pipeline.run)
         else:
             pipeline.run()
-
-    if args.robot == "reachy":
-        from reachy_mini import ReachyMini
-        from app.robot.reachy import ReachyRobot
-        with ReachyMini() as mini:
-            run(ReachyRobot(mini))
-    else:
-        from app.robot.dummy import DummyRobot
-        run(DummyRobot())
 
 
 if __name__ == "__main__":
